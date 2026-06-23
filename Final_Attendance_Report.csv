@@ -1,0 +1,981 @@
+Student_ID,Student_Name,Email,Classes_Attended,Attendance_Percentage,Certified
+1,Student_1,student1@gmail.com,9,22.5,Not Certified
+2,Student_2,student2@gmail.com,14,35.0,Not Certified
+3,Student_3,student3@gmail.com,1,2.5,Not Certified
+4,Student_4,student4@gmail.com,13,32.5,Not Certified
+5,Student_5,student5@gmail.com,40,100.0,Certified
+6,Student_6,student6@gmail.com,18,45.0,Not Certified
+7,Student_7,student7@gmail.com,15,37.5,Not Certified
+8,Student_8,student8@gmail.com,36,90.0,Certified
+9,Student_9,student9@gmail.com,2,5.0,Not Certified
+10,Student_10,student10@gmail.com,39,97.5,Certified
+11,Student_11,student11@gmail.com,37,92.5,Certified
+12,Student_12,student12@gmail.com,23,57.49999999999999,Not Certified
+13,Student_13,student13@gmail.com,19,47.5,Not Certified
+14,Student_14,student14@gmail.com,13,32.5,Not Certified
+15,Student_15,student15@gmail.com,3,7.5,Not Certified
+16,Student_16,student16@gmail.com,31,77.5,Not Certified
+17,Student_17,student17@gmail.com,16,40.0,Not Certified
+18,Student_18,student18@gmail.com,38,95.0,Certified
+19,Student_19,student19@gmail.com,36,90.0,Certified
+20,Student_20,student20@gmail.com,37,92.5,Certified
+21,Student_21,student21@gmail.com,34,85.0,Certified
+22,Student_22,student22@gmail.com,18,45.0,Not Certified
+23,Student_23,student23@gmail.com,36,90.0,Certified
+24,Student_24,student24@gmail.com,16,40.0,Not Certified
+25,Student_25,student25@gmail.com,1,2.5,Not Certified
+26,Student_26,student26@gmail.com,15,37.5,Not Certified
+27,Student_27,student27@gmail.com,17,42.5,Not Certified
+28,Student_28,student28@gmail.com,20,50.0,Not Certified
+29,Student_29,student29@gmail.com,16,40.0,Not Certified
+30,Student_30,student30@gmail.com,1,2.5,Not Certified
+31,Student_31,student31@gmail.com,3,7.5,Not Certified
+32,Student_32,student32@gmail.com,32,80.0,Certified
+33,Student_33,student33@gmail.com,29,72.5,Not Certified
+34,Student_34,student34@gmail.com,21,52.5,Not Certified
+35,Student_35,student35@gmail.com,26,65.0,Not Certified
+36,Student_36,student36@gmail.com,26,65.0,Not Certified
+37,Student_37,student37@gmail.com,28,70.0,Not Certified
+38,Student_38,student38@gmail.com,14,35.0,Not Certified
+39,Student_39,student39@gmail.com,18,45.0,Not Certified
+40,Student_40,student40@gmail.com,40,100.0,Certified
+41,Student_41,student41@gmail.com,23,57.49999999999999,Not Certified
+42,Student_42,student42@gmail.com,10,25.0,Not Certified
+43,Student_43,student43@gmail.com,38,95.0,Certified
+44,Student_44,student44@gmail.com,8,20.0,Not Certified
+45,Student_45,student45@gmail.com,25,62.5,Not Certified
+46,Student_46,student46@gmail.com,36,90.0,Certified
+47,Student_47,student47@gmail.com,7,17.5,Not Certified
+48,Student_48,student48@gmail.com,37,92.5,Certified
+49,Student_49,student49@gmail.com,15,37.5,Not Certified
+50,Student_50,student50@gmail.com,1,2.5,Not Certified
+51,Student_51,student51@gmail.com,3,7.5,Not Certified
+52,Student_52,student52@gmail.com,8,20.0,Not Certified
+53,Student_53,student53@gmail.com,10,25.0,Not Certified
+54,Student_54,student54@gmail.com,31,77.5,Not Certified
+55,Student_55,student55@gmail.com,23,57.49999999999999,Not Certified
+56,Student_56,student56@gmail.com,12,30.0,Not Certified
+57,Student_57,student57@gmail.com,10,25.0,Not Certified
+58,Student_58,student58@gmail.com,20,50.0,Not Certified
+59,Student_59,student59@gmail.com,19,47.5,Not Certified
+60,Student_60,student60@gmail.com,20,50.0,Not Certified
+61,Student_61,student61@gmail.com,9,22.5,Not Certified
+62,Student_62,student62@gmail.com,4,10.0,Not Certified
+63,Student_63,student63@gmail.com,3,7.5,Not Certified
+64,Student_64,student64@gmail.com,2,5.0,Not Certified
+65,Student_65,student65@gmail.com,0,0.0,Not Certified
+66,Student_66,student66@gmail.com,40,100.0,Certified
+67,Student_67,student67@gmail.com,9,22.5,Not Certified
+68,Student_68,student68@gmail.com,22,55.00000000000001,Not Certified
+69,Student_69,student69@gmail.com,18,45.0,Not Certified
+70,Student_70,student70@gmail.com,17,42.5,Not Certified
+71,Student_71,student71@gmail.com,22,55.00000000000001,Not Certified
+72,Student_72,student72@gmail.com,12,30.0,Not Certified
+73,Student_73,student73@gmail.com,34,85.0,Certified
+74,Student_74,student74@gmail.com,27,67.5,Not Certified
+75,Student_75,student75@gmail.com,3,7.5,Not Certified
+76,Student_76,student76@gmail.com,21,52.5,Not Certified
+77,Student_77,student77@gmail.com,8,20.0,Not Certified
+78,Student_78,student78@gmail.com,19,47.5,Not Certified
+79,Student_79,student79@gmail.com,40,100.0,Certified
+80,Student_80,student80@gmail.com,39,97.5,Certified
+81,Student_81,student81@gmail.com,14,35.0,Not Certified
+82,Student_82,student82@gmail.com,28,70.0,Not Certified
+83,Student_83,student83@gmail.com,1,2.5,Not Certified
+84,Student_84,student84@gmail.com,34,85.0,Certified
+85,Student_85,student85@gmail.com,34,85.0,Certified
+86,Student_86,student86@gmail.com,36,90.0,Certified
+87,Student_87,student87@gmail.com,1,2.5,Not Certified
+88,Student_88,student88@gmail.com,13,32.5,Not Certified
+89,Student_89,student89@gmail.com,0,0.0,Not Certified
+90,Student_90,student90@gmail.com,7,17.5,Not Certified
+91,Student_91,student91@gmail.com,34,85.0,Certified
+92,Student_92,student92@gmail.com,11,27.500000000000004,Not Certified
+93,Student_93,student93@gmail.com,27,67.5,Not Certified
+94,Student_94,student94@gmail.com,0,0.0,Not Certified
+95,Student_95,student95@gmail.com,37,92.5,Certified
+96,Student_96,student96@gmail.com,36,90.0,Certified
+97,Student_97,student97@gmail.com,24,60.0,Not Certified
+98,Student_98,student98@gmail.com,1,2.5,Not Certified
+99,Student_99,student99@gmail.com,1,2.5,Not Certified
+100,Student_100,student100@gmail.com,0,0.0,Not Certified
+101,Student_101,student101@gmail.com,4,10.0,Not Certified
+102,Student_102,student102@gmail.com,33,82.5,Certified
+103,Student_103,student103@gmail.com,16,40.0,Not Certified
+104,Student_104,student104@gmail.com,4,10.0,Not Certified
+105,Student_105,student105@gmail.com,21,52.5,Not Certified
+106,Student_106,student106@gmail.com,16,40.0,Not Certified
+107,Student_107,student107@gmail.com,17,42.5,Not Certified
+108,Student_108,student108@gmail.com,32,80.0,Certified
+109,Student_109,student109@gmail.com,21,52.5,Not Certified
+110,Student_110,student110@gmail.com,23,57.49999999999999,Not Certified
+111,Student_111,student111@gmail.com,23,57.49999999999999,Not Certified
+112,Student_112,student112@gmail.com,21,52.5,Not Certified
+113,Student_113,student113@gmail.com,31,77.5,Not Certified
+114,Student_114,student114@gmail.com,27,67.5,Not Certified
+115,Student_115,student115@gmail.com,8,20.0,Not Certified
+116,Student_116,student116@gmail.com,38,95.0,Certified
+117,Student_117,student117@gmail.com,7,17.5,Not Certified
+118,Student_118,student118@gmail.com,14,35.0,Not Certified
+119,Student_119,student119@gmail.com,38,95.0,Certified
+120,Student_120,student120@gmail.com,14,35.0,Not Certified
+121,Student_121,student121@gmail.com,26,65.0,Not Certified
+122,Student_122,student122@gmail.com,13,32.5,Not Certified
+123,Student_123,student123@gmail.com,39,97.5,Certified
+124,Student_124,student124@gmail.com,23,57.49999999999999,Not Certified
+125,Student_125,student125@gmail.com,0,0.0,Not Certified
+126,Student_126,student126@gmail.com,13,32.5,Not Certified
+127,Student_127,student127@gmail.com,37,92.5,Certified
+128,Student_128,student128@gmail.com,10,25.0,Not Certified
+129,Student_129,student129@gmail.com,39,97.5,Certified
+130,Student_130,student130@gmail.com,3,7.5,Not Certified
+131,Student_131,student131@gmail.com,9,22.5,Not Certified
+132,Student_132,student132@gmail.com,7,17.5,Not Certified
+133,Student_133,student133@gmail.com,3,7.5,Not Certified
+134,Student_134,student134@gmail.com,36,90.0,Certified
+135,Student_135,student135@gmail.com,22,55.00000000000001,Not Certified
+136,Student_136,student136@gmail.com,3,7.5,Not Certified
+137,Student_137,student137@gmail.com,20,50.0,Not Certified
+138,Student_138,student138@gmail.com,37,92.5,Certified
+139,Student_139,student139@gmail.com,11,27.500000000000004,Not Certified
+140,Student_140,student140@gmail.com,8,20.0,Not Certified
+141,Student_141,student141@gmail.com,7,17.5,Not Certified
+142,Student_142,student142@gmail.com,36,90.0,Certified
+143,Student_143,student143@gmail.com,24,60.0,Not Certified
+144,Student_144,student144@gmail.com,24,60.0,Not Certified
+145,Student_145,student145@gmail.com,17,42.5,Not Certified
+146,Student_146,student146@gmail.com,17,42.5,Not Certified
+147,Student_147,student147@gmail.com,5,12.5,Not Certified
+148,Student_148,student148@gmail.com,39,97.5,Certified
+149,Student_149,student149@gmail.com,26,65.0,Not Certified
+150,Student_150,student150@gmail.com,12,30.0,Not Certified
+151,Student_151,student151@gmail.com,11,27.500000000000004,Not Certified
+152,Student_152,student152@gmail.com,25,62.5,Not Certified
+153,Student_153,student153@gmail.com,3,7.5,Not Certified
+154,Student_154,student154@gmail.com,39,97.5,Certified
+155,Student_155,student155@gmail.com,4,10.0,Not Certified
+156,Student_156,student156@gmail.com,39,97.5,Certified
+157,Student_157,student157@gmail.com,27,67.5,Not Certified
+158,Student_158,student158@gmail.com,32,80.0,Certified
+159,Student_159,student159@gmail.com,21,52.5,Not Certified
+160,Student_160,student160@gmail.com,17,42.5,Not Certified
+161,Student_161,student161@gmail.com,16,40.0,Not Certified
+162,Student_162,student162@gmail.com,40,100.0,Certified
+163,Student_163,student163@gmail.com,22,55.00000000000001,Not Certified
+164,Student_164,student164@gmail.com,3,7.5,Not Certified
+165,Student_165,student165@gmail.com,10,25.0,Not Certified
+166,Student_166,student166@gmail.com,22,55.00000000000001,Not Certified
+167,Student_167,student167@gmail.com,38,95.0,Certified
+168,Student_168,student168@gmail.com,25,62.5,Not Certified
+169,Student_169,student169@gmail.com,9,22.5,Not Certified
+170,Student_170,student170@gmail.com,9,22.5,Not Certified
+171,Student_171,student171@gmail.com,0,0.0,Not Certified
+172,Student_172,student172@gmail.com,26,65.0,Not Certified
+173,Student_173,student173@gmail.com,38,95.0,Certified
+174,Student_174,student174@gmail.com,9,22.5,Not Certified
+175,Student_175,student175@gmail.com,7,17.5,Not Certified
+176,Student_176,student176@gmail.com,30,75.0,Not Certified
+177,Student_177,student177@gmail.com,29,72.5,Not Certified
+178,Student_178,student178@gmail.com,10,25.0,Not Certified
+179,Student_179,student179@gmail.com,21,52.5,Not Certified
+180,Student_180,student180@gmail.com,36,90.0,Certified
+181,Student_181,student181@gmail.com,7,17.5,Not Certified
+182,Student_182,student182@gmail.com,31,77.5,Not Certified
+183,Student_183,student183@gmail.com,15,37.5,Not Certified
+184,Student_184,student184@gmail.com,1,2.5,Not Certified
+185,Student_185,student185@gmail.com,14,35.0,Not Certified
+186,Student_186,student186@gmail.com,10,25.0,Not Certified
+187,Student_187,student187@gmail.com,6,15.0,Not Certified
+188,Student_188,student188@gmail.com,18,45.0,Not Certified
+189,Student_189,student189@gmail.com,15,37.5,Not Certified
+190,Student_190,student190@gmail.com,32,80.0,Certified
+191,Student_191,student191@gmail.com,27,67.5,Not Certified
+192,Student_192,student192@gmail.com,22,55.00000000000001,Not Certified
+193,Student_193,student193@gmail.com,37,92.5,Certified
+194,Student_194,student194@gmail.com,15,37.5,Not Certified
+195,Student_195,student195@gmail.com,0,0.0,Not Certified
+196,Student_196,student196@gmail.com,6,15.0,Not Certified
+197,Student_197,student197@gmail.com,40,100.0,Certified
+198,Student_198,student198@gmail.com,14,35.0,Not Certified
+199,Student_199,student199@gmail.com,6,15.0,Not Certified
+200,Student_200,student200@gmail.com,22,55.00000000000001,Not Certified
+201,Student_201,student201@gmail.com,16,40.0,Not Certified
+202,Student_202,student202@gmail.com,16,40.0,Not Certified
+203,Student_203,student203@gmail.com,10,25.0,Not Certified
+204,Student_204,student204@gmail.com,37,92.5,Certified
+205,Student_205,student205@gmail.com,39,97.5,Certified
+206,Student_206,student206@gmail.com,2,5.0,Not Certified
+207,Student_207,student207@gmail.com,9,22.5,Not Certified
+208,Student_208,student208@gmail.com,24,60.0,Not Certified
+209,Student_209,student209@gmail.com,32,80.0,Certified
+210,Student_210,student210@gmail.com,34,85.0,Certified
+211,Student_211,student211@gmail.com,29,72.5,Not Certified
+212,Student_212,student212@gmail.com,20,50.0,Not Certified
+213,Student_213,student213@gmail.com,40,100.0,Certified
+214,Student_214,student214@gmail.com,30,75.0,Not Certified
+215,Student_215,student215@gmail.com,35,87.5,Certified
+216,Student_216,student216@gmail.com,21,52.5,Not Certified
+217,Student_217,student217@gmail.com,39,97.5,Certified
+218,Student_218,student218@gmail.com,12,30.0,Not Certified
+219,Student_219,student219@gmail.com,28,70.0,Not Certified
+220,Student_220,student220@gmail.com,37,92.5,Certified
+221,Student_221,student221@gmail.com,30,75.0,Not Certified
+222,Student_222,student222@gmail.com,16,40.0,Not Certified
+223,Student_223,student223@gmail.com,16,40.0,Not Certified
+224,Student_224,student224@gmail.com,37,92.5,Certified
+225,Student_225,student225@gmail.com,37,92.5,Certified
+226,Student_226,student226@gmail.com,12,30.0,Not Certified
+227,Student_227,student227@gmail.com,8,20.0,Not Certified
+228,Student_228,student228@gmail.com,23,57.49999999999999,Not Certified
+229,Student_229,student229@gmail.com,4,10.0,Not Certified
+230,Student_230,student230@gmail.com,36,90.0,Certified
+231,Student_231,student231@gmail.com,23,57.49999999999999,Not Certified
+232,Student_232,student232@gmail.com,2,5.0,Not Certified
+233,Student_233,student233@gmail.com,19,47.5,Not Certified
+234,Student_234,student234@gmail.com,23,57.49999999999999,Not Certified
+235,Student_235,student235@gmail.com,27,67.5,Not Certified
+236,Student_236,student236@gmail.com,32,80.0,Certified
+237,Student_237,student237@gmail.com,20,50.0,Not Certified
+238,Student_238,student238@gmail.com,36,90.0,Certified
+239,Student_239,student239@gmail.com,2,5.0,Not Certified
+240,Student_240,student240@gmail.com,32,80.0,Certified
+241,Student_241,student241@gmail.com,28,70.0,Not Certified
+242,Student_242,student242@gmail.com,17,42.5,Not Certified
+243,Student_243,student243@gmail.com,7,17.5,Not Certified
+244,Student_244,student244@gmail.com,0,0.0,Not Certified
+245,Student_245,student245@gmail.com,36,90.0,Certified
+246,Student_246,student246@gmail.com,8,20.0,Not Certified
+247,Student_247,student247@gmail.com,15,37.5,Not Certified
+248,Student_248,student248@gmail.com,31,77.5,Not Certified
+249,Student_249,student249@gmail.com,25,62.5,Not Certified
+250,Student_250,student250@gmail.com,33,82.5,Certified
+251,Student_251,student251@gmail.com,31,77.5,Not Certified
+252,Student_252,student252@gmail.com,6,15.0,Not Certified
+253,Student_253,student253@gmail.com,31,77.5,Not Certified
+254,Student_254,student254@gmail.com,28,70.0,Not Certified
+255,Student_255,student255@gmail.com,13,32.5,Not Certified
+256,Student_256,student256@gmail.com,28,70.0,Not Certified
+257,Student_257,student257@gmail.com,31,77.5,Not Certified
+258,Student_258,student258@gmail.com,21,52.5,Not Certified
+259,Student_259,student259@gmail.com,24,60.0,Not Certified
+260,Student_260,student260@gmail.com,33,82.5,Certified
+261,Student_261,student261@gmail.com,14,35.0,Not Certified
+262,Student_262,student262@gmail.com,3,7.5,Not Certified
+263,Student_263,student263@gmail.com,27,67.5,Not Certified
+264,Student_264,student264@gmail.com,24,60.0,Not Certified
+265,Student_265,student265@gmail.com,21,52.5,Not Certified
+266,Student_266,student266@gmail.com,18,45.0,Not Certified
+267,Student_267,student267@gmail.com,17,42.5,Not Certified
+268,Student_268,student268@gmail.com,6,15.0,Not Certified
+269,Student_269,student269@gmail.com,18,45.0,Not Certified
+270,Student_270,student270@gmail.com,15,37.5,Not Certified
+271,Student_271,student271@gmail.com,40,100.0,Certified
+272,Student_272,student272@gmail.com,21,52.5,Not Certified
+273,Student_273,student273@gmail.com,15,37.5,Not Certified
+274,Student_274,student274@gmail.com,35,87.5,Certified
+275,Student_275,student275@gmail.com,5,12.5,Not Certified
+276,Student_276,student276@gmail.com,11,27.500000000000004,Not Certified
+277,Student_277,student277@gmail.com,4,10.0,Not Certified
+278,Student_278,student278@gmail.com,40,100.0,Certified
+279,Student_279,student279@gmail.com,34,85.0,Certified
+280,Student_280,student280@gmail.com,10,25.0,Not Certified
+281,Student_281,student281@gmail.com,34,85.0,Certified
+282,Student_282,student282@gmail.com,38,95.0,Certified
+283,Student_283,student283@gmail.com,33,82.5,Certified
+284,Student_284,student284@gmail.com,5,12.5,Not Certified
+285,Student_285,student285@gmail.com,3,7.5,Not Certified
+286,Student_286,student286@gmail.com,13,32.5,Not Certified
+287,Student_287,student287@gmail.com,28,70.0,Not Certified
+288,Student_288,student288@gmail.com,25,62.5,Not Certified
+289,Student_289,student289@gmail.com,18,45.0,Not Certified
+290,Student_290,student290@gmail.com,38,95.0,Certified
+291,Student_291,student291@gmail.com,34,85.0,Certified
+292,Student_292,student292@gmail.com,15,37.5,Not Certified
+293,Student_293,student293@gmail.com,31,77.5,Not Certified
+294,Student_294,student294@gmail.com,32,80.0,Certified
+295,Student_295,student295@gmail.com,4,10.0,Not Certified
+296,Student_296,student296@gmail.com,18,45.0,Not Certified
+297,Student_297,student297@gmail.com,35,87.5,Certified
+298,Student_298,student298@gmail.com,21,52.5,Not Certified
+299,Student_299,student299@gmail.com,22,55.00000000000001,Not Certified
+300,Student_300,student300@gmail.com,19,47.5,Not Certified
+301,Student_301,student301@gmail.com,8,20.0,Not Certified
+302,Student_302,student302@gmail.com,40,100.0,Certified
+303,Student_303,student303@gmail.com,18,45.0,Not Certified
+304,Student_304,student304@gmail.com,34,85.0,Certified
+305,Student_305,student305@gmail.com,26,65.0,Not Certified
+306,Student_306,student306@gmail.com,12,30.0,Not Certified
+307,Student_307,student307@gmail.com,24,60.0,Not Certified
+308,Student_308,student308@gmail.com,32,80.0,Certified
+309,Student_309,student309@gmail.com,34,85.0,Certified
+310,Student_310,student310@gmail.com,2,5.0,Not Certified
+311,Student_311,student311@gmail.com,12,30.0,Not Certified
+312,Student_312,student312@gmail.com,19,47.5,Not Certified
+313,Student_313,student313@gmail.com,29,72.5,Not Certified
+314,Student_314,student314@gmail.com,14,35.0,Not Certified
+315,Student_315,student315@gmail.com,20,50.0,Not Certified
+316,Student_316,student316@gmail.com,16,40.0,Not Certified
+317,Student_317,student317@gmail.com,11,27.500000000000004,Not Certified
+318,Student_318,student318@gmail.com,37,92.5,Certified
+319,Student_319,student319@gmail.com,25,62.5,Not Certified
+320,Student_320,student320@gmail.com,30,75.0,Not Certified
+321,Student_321,student321@gmail.com,14,35.0,Not Certified
+322,Student_322,student322@gmail.com,37,92.5,Certified
+323,Student_323,student323@gmail.com,24,60.0,Not Certified
+324,Student_324,student324@gmail.com,37,92.5,Certified
+325,Student_325,student325@gmail.com,39,97.5,Certified
+326,Student_326,student326@gmail.com,3,7.5,Not Certified
+327,Student_327,student327@gmail.com,1,2.5,Not Certified
+328,Student_328,student328@gmail.com,3,7.5,Not Certified
+329,Student_329,student329@gmail.com,10,25.0,Not Certified
+330,Student_330,student330@gmail.com,26,65.0,Not Certified
+331,Student_331,student331@gmail.com,5,12.5,Not Certified
+332,Student_332,student332@gmail.com,23,57.49999999999999,Not Certified
+333,Student_333,student333@gmail.com,33,82.5,Certified
+334,Student_334,student334@gmail.com,20,50.0,Not Certified
+335,Student_335,student335@gmail.com,38,95.0,Certified
+336,Student_336,student336@gmail.com,7,17.5,Not Certified
+337,Student_337,student337@gmail.com,29,72.5,Not Certified
+338,Student_338,student338@gmail.com,18,45.0,Not Certified
+339,Student_339,student339@gmail.com,26,65.0,Not Certified
+340,Student_340,student340@gmail.com,4,10.0,Not Certified
+341,Student_341,student341@gmail.com,10,25.0,Not Certified
+342,Student_342,student342@gmail.com,27,67.5,Not Certified
+343,Student_343,student343@gmail.com,1,2.5,Not Certified
+344,Student_344,student344@gmail.com,27,67.5,Not Certified
+345,Student_345,student345@gmail.com,31,77.5,Not Certified
+346,Student_346,student346@gmail.com,2,5.0,Not Certified
+347,Student_347,student347@gmail.com,33,82.5,Certified
+348,Student_348,student348@gmail.com,9,22.5,Not Certified
+349,Student_349,student349@gmail.com,34,85.0,Certified
+350,Student_350,student350@gmail.com,22,55.00000000000001,Not Certified
+351,Student_351,student351@gmail.com,19,47.5,Not Certified
+352,Student_352,student352@gmail.com,21,52.5,Not Certified
+353,Student_353,student353@gmail.com,39,97.5,Certified
+354,Student_354,student354@gmail.com,6,15.0,Not Certified
+355,Student_355,student355@gmail.com,37,92.5,Certified
+356,Student_356,student356@gmail.com,7,17.5,Not Certified
+357,Student_357,student357@gmail.com,13,32.5,Not Certified
+358,Student_358,student358@gmail.com,6,15.0,Not Certified
+359,Student_359,student359@gmail.com,9,22.5,Not Certified
+360,Student_360,student360@gmail.com,18,45.0,Not Certified
+361,Student_361,student361@gmail.com,14,35.0,Not Certified
+362,Student_362,student362@gmail.com,40,100.0,Certified
+363,Student_363,student363@gmail.com,10,25.0,Not Certified
+364,Student_364,student364@gmail.com,0,0.0,Not Certified
+365,Student_365,student365@gmail.com,19,47.5,Not Certified
+366,Student_366,student366@gmail.com,13,32.5,Not Certified
+367,Student_367,student367@gmail.com,40,100.0,Certified
+368,Student_368,student368@gmail.com,20,50.0,Not Certified
+369,Student_369,student369@gmail.com,16,40.0,Not Certified
+370,Student_370,student370@gmail.com,19,47.5,Not Certified
+371,Student_371,student371@gmail.com,39,97.5,Certified
+372,Student_372,student372@gmail.com,32,80.0,Certified
+373,Student_373,student373@gmail.com,32,80.0,Certified
+374,Student_374,student374@gmail.com,29,72.5,Not Certified
+375,Student_375,student375@gmail.com,13,32.5,Not Certified
+376,Student_376,student376@gmail.com,7,17.5,Not Certified
+377,Student_377,student377@gmail.com,25,62.5,Not Certified
+378,Student_378,student378@gmail.com,31,77.5,Not Certified
+379,Student_379,student379@gmail.com,24,60.0,Not Certified
+380,Student_380,student380@gmail.com,31,77.5,Not Certified
+381,Student_381,student381@gmail.com,1,2.5,Not Certified
+382,Student_382,student382@gmail.com,10,25.0,Not Certified
+383,Student_383,student383@gmail.com,17,42.5,Not Certified
+384,Student_384,student384@gmail.com,19,47.5,Not Certified
+385,Student_385,student385@gmail.com,34,85.0,Certified
+386,Student_386,student386@gmail.com,18,45.0,Not Certified
+387,Student_387,student387@gmail.com,25,62.5,Not Certified
+388,Student_388,student388@gmail.com,3,7.5,Not Certified
+389,Student_389,student389@gmail.com,36,90.0,Certified
+390,Student_390,student390@gmail.com,10,25.0,Not Certified
+391,Student_391,student391@gmail.com,1,2.5,Not Certified
+392,Student_392,student392@gmail.com,6,15.0,Not Certified
+393,Student_393,student393@gmail.com,17,42.5,Not Certified
+394,Student_394,student394@gmail.com,14,35.0,Not Certified
+395,Student_395,student395@gmail.com,29,72.5,Not Certified
+396,Student_396,student396@gmail.com,27,67.5,Not Certified
+397,Student_397,student397@gmail.com,39,97.5,Certified
+398,Student_398,student398@gmail.com,22,55.00000000000001,Not Certified
+399,Student_399,student399@gmail.com,28,70.0,Not Certified
+400,Student_400,student400@gmail.com,34,85.0,Certified
+401,Student_401,student401@gmail.com,30,75.0,Not Certified
+402,Student_402,student402@gmail.com,7,17.5,Not Certified
+403,Student_403,student403@gmail.com,17,42.5,Not Certified
+404,Student_404,student404@gmail.com,2,5.0,Not Certified
+405,Student_405,student405@gmail.com,16,40.0,Not Certified
+406,Student_406,student406@gmail.com,0,0.0,Not Certified
+407,Student_407,student407@gmail.com,3,7.5,Not Certified
+408,Student_408,student408@gmail.com,17,42.5,Not Certified
+409,Student_409,student409@gmail.com,7,17.5,Not Certified
+410,Student_410,student410@gmail.com,30,75.0,Not Certified
+411,Student_411,student411@gmail.com,7,17.5,Not Certified
+412,Student_412,student412@gmail.com,7,17.5,Not Certified
+413,Student_413,student413@gmail.com,12,30.0,Not Certified
+414,Student_414,student414@gmail.com,30,75.0,Not Certified
+415,Student_415,student415@gmail.com,2,5.0,Not Certified
+416,Student_416,student416@gmail.com,10,25.0,Not Certified
+417,Student_417,student417@gmail.com,0,0.0,Not Certified
+418,Student_418,student418@gmail.com,4,10.0,Not Certified
+419,Student_419,student419@gmail.com,12,30.0,Not Certified
+420,Student_420,student420@gmail.com,21,52.5,Not Certified
+421,Student_421,student421@gmail.com,22,55.00000000000001,Not Certified
+422,Student_422,student422@gmail.com,36,90.0,Certified
+423,Student_423,student423@gmail.com,35,87.5,Certified
+424,Student_424,student424@gmail.com,36,90.0,Certified
+425,Student_425,student425@gmail.com,15,37.5,Not Certified
+426,Student_426,student426@gmail.com,3,7.5,Not Certified
+427,Student_427,student427@gmail.com,14,35.0,Not Certified
+428,Student_428,student428@gmail.com,24,60.0,Not Certified
+429,Student_429,student429@gmail.com,34,85.0,Certified
+430,Student_430,student430@gmail.com,11,27.500000000000004,Not Certified
+431,Student_431,student431@gmail.com,9,22.5,Not Certified
+432,Student_432,student432@gmail.com,38,95.0,Certified
+433,Student_433,student433@gmail.com,16,40.0,Not Certified
+434,Student_434,student434@gmail.com,13,32.5,Not Certified
+435,Student_435,student435@gmail.com,8,20.0,Not Certified
+436,Student_436,student436@gmail.com,3,7.5,Not Certified
+437,Student_437,student437@gmail.com,18,45.0,Not Certified
+438,Student_438,student438@gmail.com,23,57.49999999999999,Not Certified
+439,Student_439,student439@gmail.com,7,17.5,Not Certified
+440,Student_440,student440@gmail.com,13,32.5,Not Certified
+441,Student_441,student441@gmail.com,36,90.0,Certified
+442,Student_442,student442@gmail.com,25,62.5,Not Certified
+443,Student_443,student443@gmail.com,40,100.0,Certified
+444,Student_444,student444@gmail.com,33,82.5,Certified
+445,Student_445,student445@gmail.com,3,7.5,Not Certified
+446,Student_446,student446@gmail.com,7,17.5,Not Certified
+447,Student_447,student447@gmail.com,15,37.5,Not Certified
+448,Student_448,student448@gmail.com,0,0.0,Not Certified
+449,Student_449,student449@gmail.com,36,90.0,Certified
+450,Student_450,student450@gmail.com,22,55.00000000000001,Not Certified
+451,Student_451,student451@gmail.com,27,67.5,Not Certified
+452,Student_452,student452@gmail.com,16,40.0,Not Certified
+453,Student_453,student453@gmail.com,20,50.0,Not Certified
+454,Student_454,student454@gmail.com,34,85.0,Certified
+455,Student_455,student455@gmail.com,6,15.0,Not Certified
+456,Student_456,student456@gmail.com,37,92.5,Certified
+457,Student_457,student457@gmail.com,8,20.0,Not Certified
+458,Student_458,student458@gmail.com,26,65.0,Not Certified
+459,Student_459,student459@gmail.com,6,15.0,Not Certified
+460,Student_460,student460@gmail.com,15,37.5,Not Certified
+461,Student_461,student461@gmail.com,26,65.0,Not Certified
+462,Student_462,student462@gmail.com,2,5.0,Not Certified
+463,Student_463,student463@gmail.com,32,80.0,Certified
+464,Student_464,student464@gmail.com,7,17.5,Not Certified
+465,Student_465,student465@gmail.com,6,15.0,Not Certified
+466,Student_466,student466@gmail.com,29,72.5,Not Certified
+467,Student_467,student467@gmail.com,21,52.5,Not Certified
+468,Student_468,student468@gmail.com,34,85.0,Certified
+469,Student_469,student469@gmail.com,2,5.0,Not Certified
+470,Student_470,student470@gmail.com,0,0.0,Not Certified
+471,Student_471,student471@gmail.com,33,82.5,Certified
+472,Student_472,student472@gmail.com,37,92.5,Certified
+473,Student_473,student473@gmail.com,7,17.5,Not Certified
+474,Student_474,student474@gmail.com,20,50.0,Not Certified
+475,Student_475,student475@gmail.com,25,62.5,Not Certified
+476,Student_476,student476@gmail.com,14,35.0,Not Certified
+477,Student_477,student477@gmail.com,19,47.5,Not Certified
+478,Student_478,student478@gmail.com,34,85.0,Certified
+479,Student_479,student479@gmail.com,38,95.0,Certified
+480,Student_480,student480@gmail.com,10,25.0,Not Certified
+481,Student_481,student481@gmail.com,30,75.0,Not Certified
+482,Student_482,student482@gmail.com,26,65.0,Not Certified
+483,Student_483,student483@gmail.com,0,0.0,Not Certified
+484,Student_484,student484@gmail.com,0,0.0,Not Certified
+485,Student_485,student485@gmail.com,26,65.0,Not Certified
+486,Student_486,student486@gmail.com,37,92.5,Certified
+487,Student_487,student487@gmail.com,19,47.5,Not Certified
+488,Student_488,student488@gmail.com,6,15.0,Not Certified
+489,Student_489,student489@gmail.com,26,65.0,Not Certified
+490,Student_490,student490@gmail.com,2,5.0,Not Certified
+491,Student_491,student491@gmail.com,16,40.0,Not Certified
+492,Student_492,student492@gmail.com,22,55.00000000000001,Not Certified
+493,Student_493,student493@gmail.com,32,80.0,Certified
+494,Student_494,student494@gmail.com,20,50.0,Not Certified
+495,Student_495,student495@gmail.com,35,87.5,Certified
+496,Student_496,student496@gmail.com,2,5.0,Not Certified
+497,Student_497,student497@gmail.com,29,72.5,Not Certified
+498,Student_498,student498@gmail.com,27,67.5,Not Certified
+499,Student_499,student499@gmail.com,32,80.0,Certified
+500,Student_500,student500@gmail.com,31,77.5,Not Certified
+501,Student_501,student501@gmail.com,32,80.0,Certified
+502,Student_502,student502@gmail.com,1,2.5,Not Certified
+503,Student_503,student503@gmail.com,37,92.5,Certified
+504,Student_504,student504@gmail.com,4,10.0,Not Certified
+505,Student_505,student505@gmail.com,12,30.0,Not Certified
+506,Student_506,student506@gmail.com,21,52.5,Not Certified
+507,Student_507,student507@gmail.com,8,20.0,Not Certified
+508,Student_508,student508@gmail.com,13,32.5,Not Certified
+509,Student_509,student509@gmail.com,22,55.00000000000001,Not Certified
+510,Student_510,student510@gmail.com,32,80.0,Certified
+511,Student_511,student511@gmail.com,11,27.500000000000004,Not Certified
+512,Student_512,student512@gmail.com,38,95.0,Certified
+513,Student_513,student513@gmail.com,18,45.0,Not Certified
+514,Student_514,student514@gmail.com,38,95.0,Certified
+515,Student_515,student515@gmail.com,37,92.5,Certified
+516,Student_516,student516@gmail.com,37,92.5,Certified
+517,Student_517,student517@gmail.com,10,25.0,Not Certified
+518,Student_518,student518@gmail.com,2,5.0,Not Certified
+519,Student_519,student519@gmail.com,26,65.0,Not Certified
+520,Student_520,student520@gmail.com,2,5.0,Not Certified
+521,Student_521,student521@gmail.com,39,97.5,Certified
+522,Student_522,student522@gmail.com,15,37.5,Not Certified
+523,Student_523,student523@gmail.com,34,85.0,Certified
+524,Student_524,student524@gmail.com,25,62.5,Not Certified
+525,Student_525,student525@gmail.com,0,0.0,Not Certified
+526,Student_526,student526@gmail.com,1,2.5,Not Certified
+527,Student_527,student527@gmail.com,0,0.0,Not Certified
+528,Student_528,student528@gmail.com,17,42.5,Not Certified
+529,Student_529,student529@gmail.com,18,45.0,Not Certified
+530,Student_530,student530@gmail.com,38,95.0,Certified
+531,Student_531,student531@gmail.com,25,62.5,Not Certified
+532,Student_532,student532@gmail.com,30,75.0,Not Certified
+533,Student_533,student533@gmail.com,6,15.0,Not Certified
+534,Student_534,student534@gmail.com,3,7.5,Not Certified
+535,Student_535,student535@gmail.com,15,37.5,Not Certified
+536,Student_536,student536@gmail.com,12,30.0,Not Certified
+537,Student_537,student537@gmail.com,36,90.0,Certified
+538,Student_538,student538@gmail.com,38,95.0,Certified
+539,Student_539,student539@gmail.com,14,35.0,Not Certified
+540,Student_540,student540@gmail.com,3,7.5,Not Certified
+541,Student_541,student541@gmail.com,39,97.5,Certified
+542,Student_542,student542@gmail.com,11,27.500000000000004,Not Certified
+543,Student_543,student543@gmail.com,33,82.5,Certified
+544,Student_544,student544@gmail.com,27,67.5,Not Certified
+545,Student_545,student545@gmail.com,27,67.5,Not Certified
+546,Student_546,student546@gmail.com,11,27.500000000000004,Not Certified
+547,Student_547,student547@gmail.com,16,40.0,Not Certified
+548,Student_548,student548@gmail.com,27,67.5,Not Certified
+549,Student_549,student549@gmail.com,31,77.5,Not Certified
+550,Student_550,student550@gmail.com,12,30.0,Not Certified
+551,Student_551,student551@gmail.com,2,5.0,Not Certified
+552,Student_552,student552@gmail.com,12,30.0,Not Certified
+553,Student_553,student553@gmail.com,21,52.5,Not Certified
+554,Student_554,student554@gmail.com,30,75.0,Not Certified
+555,Student_555,student555@gmail.com,27,67.5,Not Certified
+556,Student_556,student556@gmail.com,14,35.0,Not Certified
+557,Student_557,student557@gmail.com,11,27.500000000000004,Not Certified
+558,Student_558,student558@gmail.com,19,47.5,Not Certified
+559,Student_559,student559@gmail.com,2,5.0,Not Certified
+560,Student_560,student560@gmail.com,40,100.0,Certified
+561,Student_561,student561@gmail.com,35,87.5,Certified
+562,Student_562,student562@gmail.com,0,0.0,Not Certified
+563,Student_563,student563@gmail.com,20,50.0,Not Certified
+564,Student_564,student564@gmail.com,30,75.0,Not Certified
+565,Student_565,student565@gmail.com,25,62.5,Not Certified
+566,Student_566,student566@gmail.com,28,70.0,Not Certified
+567,Student_567,student567@gmail.com,2,5.0,Not Certified
+568,Student_568,student568@gmail.com,29,72.5,Not Certified
+569,Student_569,student569@gmail.com,7,17.5,Not Certified
+570,Student_570,student570@gmail.com,39,97.5,Certified
+571,Student_571,student571@gmail.com,29,72.5,Not Certified
+572,Student_572,student572@gmail.com,26,65.0,Not Certified
+573,Student_573,student573@gmail.com,14,35.0,Not Certified
+574,Student_574,student574@gmail.com,33,82.5,Certified
+575,Student_575,student575@gmail.com,35,87.5,Certified
+576,Student_576,student576@gmail.com,9,22.5,Not Certified
+577,Student_577,student577@gmail.com,21,52.5,Not Certified
+578,Student_578,student578@gmail.com,28,70.0,Not Certified
+579,Student_579,student579@gmail.com,25,62.5,Not Certified
+580,Student_580,student580@gmail.com,18,45.0,Not Certified
+581,Student_581,student581@gmail.com,18,45.0,Not Certified
+582,Student_582,student582@gmail.com,36,90.0,Certified
+583,Student_583,student583@gmail.com,39,97.5,Certified
+584,Student_584,student584@gmail.com,25,62.5,Not Certified
+585,Student_585,student585@gmail.com,26,65.0,Not Certified
+586,Student_586,student586@gmail.com,35,87.5,Certified
+587,Student_587,student587@gmail.com,24,60.0,Not Certified
+588,Student_588,student588@gmail.com,2,5.0,Not Certified
+589,Student_589,student589@gmail.com,31,77.5,Not Certified
+590,Student_590,student590@gmail.com,17,42.5,Not Certified
+591,Student_591,student591@gmail.com,21,52.5,Not Certified
+592,Student_592,student592@gmail.com,7,17.5,Not Certified
+593,Student_593,student593@gmail.com,25,62.5,Not Certified
+594,Student_594,student594@gmail.com,0,0.0,Not Certified
+595,Student_595,student595@gmail.com,26,65.0,Not Certified
+596,Student_596,student596@gmail.com,22,55.00000000000001,Not Certified
+597,Student_597,student597@gmail.com,9,22.5,Not Certified
+598,Student_598,student598@gmail.com,14,35.0,Not Certified
+599,Student_599,student599@gmail.com,9,22.5,Not Certified
+600,Student_600,student600@gmail.com,28,70.0,Not Certified
+601,Student_601,student601@gmail.com,2,5.0,Not Certified
+602,Student_602,student602@gmail.com,9,22.5,Not Certified
+603,Student_603,student603@gmail.com,19,47.5,Not Certified
+604,Student_604,student604@gmail.com,40,100.0,Certified
+605,Student_605,student605@gmail.com,1,2.5,Not Certified
+606,Student_606,student606@gmail.com,3,7.5,Not Certified
+607,Student_607,student607@gmail.com,1,2.5,Not Certified
+608,Student_608,student608@gmail.com,21,52.5,Not Certified
+609,Student_609,student609@gmail.com,17,42.5,Not Certified
+610,Student_610,student610@gmail.com,13,32.5,Not Certified
+611,Student_611,student611@gmail.com,22,55.00000000000001,Not Certified
+612,Student_612,student612@gmail.com,37,92.5,Certified
+613,Student_613,student613@gmail.com,21,52.5,Not Certified
+614,Student_614,student614@gmail.com,8,20.0,Not Certified
+615,Student_615,student615@gmail.com,3,7.5,Not Certified
+616,Student_616,student616@gmail.com,15,37.5,Not Certified
+617,Student_617,student617@gmail.com,15,37.5,Not Certified
+618,Student_618,student618@gmail.com,20,50.0,Not Certified
+619,Student_619,student619@gmail.com,20,50.0,Not Certified
+620,Student_620,student620@gmail.com,35,87.5,Certified
+621,Student_621,student621@gmail.com,17,42.5,Not Certified
+622,Student_622,student622@gmail.com,40,100.0,Certified
+623,Student_623,student623@gmail.com,25,62.5,Not Certified
+624,Student_624,student624@gmail.com,33,82.5,Certified
+625,Student_625,student625@gmail.com,20,50.0,Not Certified
+626,Student_626,student626@gmail.com,16,40.0,Not Certified
+627,Student_627,student627@gmail.com,35,87.5,Certified
+628,Student_628,student628@gmail.com,21,52.5,Not Certified
+629,Student_629,student629@gmail.com,18,45.0,Not Certified
+630,Student_630,student630@gmail.com,13,32.5,Not Certified
+631,Student_631,student631@gmail.com,15,37.5,Not Certified
+632,Student_632,student632@gmail.com,4,10.0,Not Certified
+633,Student_633,student633@gmail.com,33,82.5,Certified
+634,Student_634,student634@gmail.com,39,97.5,Certified
+635,Student_635,student635@gmail.com,8,20.0,Not Certified
+636,Student_636,student636@gmail.com,39,97.5,Certified
+637,Student_637,student637@gmail.com,12,30.0,Not Certified
+638,Student_638,student638@gmail.com,8,20.0,Not Certified
+639,Student_639,student639@gmail.com,3,7.5,Not Certified
+640,Student_640,student640@gmail.com,16,40.0,Not Certified
+641,Student_641,student641@gmail.com,1,2.5,Not Certified
+642,Student_642,student642@gmail.com,32,80.0,Certified
+643,Student_643,student643@gmail.com,11,27.500000000000004,Not Certified
+644,Student_644,student644@gmail.com,11,27.500000000000004,Not Certified
+645,Student_645,student645@gmail.com,26,65.0,Not Certified
+646,Student_646,student646@gmail.com,17,42.5,Not Certified
+647,Student_647,student647@gmail.com,21,52.5,Not Certified
+648,Student_648,student648@gmail.com,16,40.0,Not Certified
+649,Student_649,student649@gmail.com,0,0.0,Not Certified
+650,Student_650,student650@gmail.com,3,7.5,Not Certified
+651,Student_651,student651@gmail.com,21,52.5,Not Certified
+652,Student_652,student652@gmail.com,7,17.5,Not Certified
+653,Student_653,student653@gmail.com,0,0.0,Not Certified
+654,Student_654,student654@gmail.com,19,47.5,Not Certified
+655,Student_655,student655@gmail.com,2,5.0,Not Certified
+656,Student_656,student656@gmail.com,13,32.5,Not Certified
+657,Student_657,student657@gmail.com,6,15.0,Not Certified
+658,Student_658,student658@gmail.com,9,22.5,Not Certified
+659,Student_659,student659@gmail.com,24,60.0,Not Certified
+660,Student_660,student660@gmail.com,2,5.0,Not Certified
+661,Student_661,student661@gmail.com,39,97.5,Certified
+662,Student_662,student662@gmail.com,17,42.5,Not Certified
+663,Student_663,student663@gmail.com,16,40.0,Not Certified
+664,Student_664,student664@gmail.com,21,52.5,Not Certified
+665,Student_665,student665@gmail.com,27,67.5,Not Certified
+666,Student_666,student666@gmail.com,15,37.5,Not Certified
+667,Student_667,student667@gmail.com,35,87.5,Certified
+668,Student_668,student668@gmail.com,23,57.49999999999999,Not Certified
+669,Student_669,student669@gmail.com,26,65.0,Not Certified
+670,Student_670,student670@gmail.com,29,72.5,Not Certified
+671,Student_671,student671@gmail.com,19,47.5,Not Certified
+672,Student_672,student672@gmail.com,39,97.5,Certified
+673,Student_673,student673@gmail.com,29,72.5,Not Certified
+674,Student_674,student674@gmail.com,38,95.0,Certified
+675,Student_675,student675@gmail.com,32,80.0,Certified
+676,Student_676,student676@gmail.com,19,47.5,Not Certified
+677,Student_677,student677@gmail.com,40,100.0,Certified
+678,Student_678,student678@gmail.com,2,5.0,Not Certified
+679,Student_679,student679@gmail.com,25,62.5,Not Certified
+680,Student_680,student680@gmail.com,26,65.0,Not Certified
+681,Student_681,student681@gmail.com,19,47.5,Not Certified
+682,Student_682,student682@gmail.com,40,100.0,Certified
+683,Student_683,student683@gmail.com,31,77.5,Not Certified
+684,Student_684,student684@gmail.com,31,77.5,Not Certified
+685,Student_685,student685@gmail.com,28,70.0,Not Certified
+686,Student_686,student686@gmail.com,37,92.5,Certified
+687,Student_687,student687@gmail.com,35,87.5,Certified
+688,Student_688,student688@gmail.com,2,5.0,Not Certified
+689,Student_689,student689@gmail.com,31,77.5,Not Certified
+690,Student_690,student690@gmail.com,10,25.0,Not Certified
+691,Student_691,student691@gmail.com,28,70.0,Not Certified
+692,Student_692,student692@gmail.com,0,0.0,Not Certified
+693,Student_693,student693@gmail.com,36,90.0,Certified
+694,Student_694,student694@gmail.com,37,92.5,Certified
+695,Student_695,student695@gmail.com,34,85.0,Certified
+696,Student_696,student696@gmail.com,36,90.0,Certified
+697,Student_697,student697@gmail.com,0,0.0,Not Certified
+698,Student_698,student698@gmail.com,25,62.5,Not Certified
+699,Student_699,student699@gmail.com,28,70.0,Not Certified
+700,Student_700,student700@gmail.com,39,97.5,Certified
+701,Student_701,student701@gmail.com,9,22.5,Not Certified
+702,Student_702,student702@gmail.com,33,82.5,Certified
+703,Student_703,student703@gmail.com,9,22.5,Not Certified
+704,Student_704,student704@gmail.com,1,2.5,Not Certified
+705,Student_705,student705@gmail.com,25,62.5,Not Certified
+706,Student_706,student706@gmail.com,19,47.5,Not Certified
+707,Student_707,student707@gmail.com,6,15.0,Not Certified
+708,Student_708,student708@gmail.com,25,62.5,Not Certified
+709,Student_709,student709@gmail.com,4,10.0,Not Certified
+710,Student_710,student710@gmail.com,0,0.0,Not Certified
+711,Student_711,student711@gmail.com,11,27.500000000000004,Not Certified
+712,Student_712,student712@gmail.com,27,67.5,Not Certified
+713,Student_713,student713@gmail.com,37,92.5,Certified
+714,Student_714,student714@gmail.com,12,30.0,Not Certified
+715,Student_715,student715@gmail.com,30,75.0,Not Certified
+716,Student_716,student716@gmail.com,30,75.0,Not Certified
+717,Student_717,student717@gmail.com,26,65.0,Not Certified
+718,Student_718,student718@gmail.com,12,30.0,Not Certified
+719,Student_719,student719@gmail.com,8,20.0,Not Certified
+720,Student_720,student720@gmail.com,11,27.500000000000004,Not Certified
+721,Student_721,student721@gmail.com,1,2.5,Not Certified
+722,Student_722,student722@gmail.com,3,7.5,Not Certified
+723,Student_723,student723@gmail.com,28,70.0,Not Certified
+724,Student_724,student724@gmail.com,39,97.5,Certified
+725,Student_725,student725@gmail.com,13,32.5,Not Certified
+726,Student_726,student726@gmail.com,25,62.5,Not Certified
+727,Student_727,student727@gmail.com,0,0.0,Not Certified
+728,Student_728,student728@gmail.com,22,55.00000000000001,Not Certified
+729,Student_729,student729@gmail.com,8,20.0,Not Certified
+730,Student_730,student730@gmail.com,32,80.0,Certified
+731,Student_731,student731@gmail.com,0,0.0,Not Certified
+732,Student_732,student732@gmail.com,9,22.5,Not Certified
+733,Student_733,student733@gmail.com,15,37.5,Not Certified
+734,Student_734,student734@gmail.com,37,92.5,Certified
+735,Student_735,student735@gmail.com,3,7.5,Not Certified
+736,Student_736,student736@gmail.com,1,2.5,Not Certified
+737,Student_737,student737@gmail.com,13,32.5,Not Certified
+738,Student_738,student738@gmail.com,20,50.0,Not Certified
+739,Student_739,student739@gmail.com,8,20.0,Not Certified
+740,Student_740,student740@gmail.com,21,52.5,Not Certified
+741,Student_741,student741@gmail.com,7,17.5,Not Certified
+742,Student_742,student742@gmail.com,6,15.0,Not Certified
+743,Student_743,student743@gmail.com,36,90.0,Certified
+744,Student_744,student744@gmail.com,26,65.0,Not Certified
+745,Student_745,student745@gmail.com,24,60.0,Not Certified
+746,Student_746,student746@gmail.com,28,70.0,Not Certified
+747,Student_747,student747@gmail.com,35,87.5,Certified
+748,Student_748,student748@gmail.com,20,50.0,Not Certified
+749,Student_749,student749@gmail.com,8,20.0,Not Certified
+750,Student_750,student750@gmail.com,7,17.5,Not Certified
+751,Student_751,student751@gmail.com,14,35.0,Not Certified
+752,Student_752,student752@gmail.com,27,67.5,Not Certified
+753,Student_753,student753@gmail.com,35,87.5,Certified
+754,Student_754,student754@gmail.com,24,60.0,Not Certified
+755,Student_755,student755@gmail.com,27,67.5,Not Certified
+756,Student_756,student756@gmail.com,35,87.5,Certified
+757,Student_757,student757@gmail.com,8,20.0,Not Certified
+758,Student_758,student758@gmail.com,35,87.5,Certified
+759,Student_759,student759@gmail.com,17,42.5,Not Certified
+760,Student_760,student760@gmail.com,35,87.5,Certified
+761,Student_761,student761@gmail.com,25,62.5,Not Certified
+762,Student_762,student762@gmail.com,29,72.5,Not Certified
+763,Student_763,student763@gmail.com,18,45.0,Not Certified
+764,Student_764,student764@gmail.com,26,65.0,Not Certified
+765,Student_765,student765@gmail.com,18,45.0,Not Certified
+766,Student_766,student766@gmail.com,0,0.0,Not Certified
+767,Student_767,student767@gmail.com,14,35.0,Not Certified
+768,Student_768,student768@gmail.com,18,45.0,Not Certified
+769,Student_769,student769@gmail.com,27,67.5,Not Certified
+770,Student_770,student770@gmail.com,28,70.0,Not Certified
+771,Student_771,student771@gmail.com,32,80.0,Certified
+772,Student_772,student772@gmail.com,34,85.0,Certified
+773,Student_773,student773@gmail.com,23,57.49999999999999,Not Certified
+774,Student_774,student774@gmail.com,11,27.500000000000004,Not Certified
+775,Student_775,student775@gmail.com,11,27.500000000000004,Not Certified
+776,Student_776,student776@gmail.com,5,12.5,Not Certified
+777,Student_777,student777@gmail.com,5,12.5,Not Certified
+778,Student_778,student778@gmail.com,28,70.0,Not Certified
+779,Student_779,student779@gmail.com,26,65.0,Not Certified
+780,Student_780,student780@gmail.com,29,72.5,Not Certified
+781,Student_781,student781@gmail.com,2,5.0,Not Certified
+782,Student_782,student782@gmail.com,34,85.0,Certified
+783,Student_783,student783@gmail.com,37,92.5,Certified
+784,Student_784,student784@gmail.com,32,80.0,Certified
+785,Student_785,student785@gmail.com,18,45.0,Not Certified
+786,Student_786,student786@gmail.com,15,37.5,Not Certified
+787,Student_787,student787@gmail.com,37,92.5,Certified
+788,Student_788,student788@gmail.com,25,62.5,Not Certified
+789,Student_789,student789@gmail.com,7,17.5,Not Certified
+790,Student_790,student790@gmail.com,26,65.0,Not Certified
+791,Student_791,student791@gmail.com,6,15.0,Not Certified
+792,Student_792,student792@gmail.com,36,90.0,Certified
+793,Student_793,student793@gmail.com,40,100.0,Certified
+794,Student_794,student794@gmail.com,32,80.0,Certified
+795,Student_795,student795@gmail.com,1,2.5,Not Certified
+796,Student_796,student796@gmail.com,13,32.5,Not Certified
+797,Student_797,student797@gmail.com,39,97.5,Certified
+798,Student_798,student798@gmail.com,33,82.5,Certified
+799,Student_799,student799@gmail.com,10,25.0,Not Certified
+800,Student_800,student800@gmail.com,28,70.0,Not Certified
+801,Student_801,student801@gmail.com,14,35.0,Not Certified
+802,Student_802,student802@gmail.com,2,5.0,Not Certified
+803,Student_803,student803@gmail.com,37,92.5,Certified
+804,Student_804,student804@gmail.com,40,100.0,Certified
+805,Student_805,student805@gmail.com,20,50.0,Not Certified
+806,Student_806,student806@gmail.com,28,70.0,Not Certified
+807,Student_807,student807@gmail.com,29,72.5,Not Certified
+808,Student_808,student808@gmail.com,27,67.5,Not Certified
+809,Student_809,student809@gmail.com,22,55.00000000000001,Not Certified
+810,Student_810,student810@gmail.com,6,15.0,Not Certified
+811,Student_811,student811@gmail.com,19,47.5,Not Certified
+812,Student_812,student812@gmail.com,37,92.5,Certified
+813,Student_813,student813@gmail.com,34,85.0,Certified
+814,Student_814,student814@gmail.com,14,35.0,Not Certified
+815,Student_815,student815@gmail.com,24,60.0,Not Certified
+816,Student_816,student816@gmail.com,16,40.0,Not Certified
+817,Student_817,student817@gmail.com,0,0.0,Not Certified
+818,Student_818,student818@gmail.com,23,57.49999999999999,Not Certified
+819,Student_819,student819@gmail.com,2,5.0,Not Certified
+820,Student_820,student820@gmail.com,13,32.5,Not Certified
+821,Student_821,student821@gmail.com,15,37.5,Not Certified
+822,Student_822,student822@gmail.com,14,35.0,Not Certified
+823,Student_823,student823@gmail.com,19,47.5,Not Certified
+824,Student_824,student824@gmail.com,23,57.49999999999999,Not Certified
+825,Student_825,student825@gmail.com,31,77.5,Not Certified
+826,Student_826,student826@gmail.com,12,30.0,Not Certified
+827,Student_827,student827@gmail.com,9,22.5,Not Certified
+828,Student_828,student828@gmail.com,37,92.5,Certified
+829,Student_829,student829@gmail.com,1,2.5,Not Certified
+830,Student_830,student830@gmail.com,22,55.00000000000001,Not Certified
+831,Student_831,student831@gmail.com,28,70.0,Not Certified
+832,Student_832,student832@gmail.com,4,10.0,Not Certified
+833,Student_833,student833@gmail.com,14,35.0,Not Certified
+834,Student_834,student834@gmail.com,25,62.5,Not Certified
+835,Student_835,student835@gmail.com,33,82.5,Certified
+836,Student_836,student836@gmail.com,5,12.5,Not Certified
+837,Student_837,student837@gmail.com,0,0.0,Not Certified
+838,Student_838,student838@gmail.com,0,0.0,Not Certified
+839,Student_839,student839@gmail.com,27,67.5,Not Certified
+840,Student_840,student840@gmail.com,22,55.00000000000001,Not Certified
+841,Student_841,student841@gmail.com,18,45.0,Not Certified
+842,Student_842,student842@gmail.com,29,72.5,Not Certified
+843,Student_843,student843@gmail.com,36,90.0,Certified
+844,Student_844,student844@gmail.com,5,12.5,Not Certified
+845,Student_845,student845@gmail.com,22,55.00000000000001,Not Certified
+846,Student_846,student846@gmail.com,32,80.0,Certified
+847,Student_847,student847@gmail.com,32,80.0,Certified
+848,Student_848,student848@gmail.com,40,100.0,Certified
+849,Student_849,student849@gmail.com,19,47.5,Not Certified
+850,Student_850,student850@gmail.com,14,35.0,Not Certified
+851,Student_851,student851@gmail.com,9,22.5,Not Certified
+852,Student_852,student852@gmail.com,22,55.00000000000001,Not Certified
+853,Student_853,student853@gmail.com,15,37.5,Not Certified
+854,Student_854,student854@gmail.com,8,20.0,Not Certified
+855,Student_855,student855@gmail.com,18,45.0,Not Certified
+856,Student_856,student856@gmail.com,37,92.5,Certified
+857,Student_857,student857@gmail.com,29,72.5,Not Certified
+858,Student_858,student858@gmail.com,13,32.5,Not Certified
+859,Student_859,student859@gmail.com,29,72.5,Not Certified
+860,Student_860,student860@gmail.com,39,97.5,Certified
+861,Student_861,student861@gmail.com,4,10.0,Not Certified
+862,Student_862,student862@gmail.com,36,90.0,Certified
+863,Student_863,student863@gmail.com,37,92.5,Certified
+864,Student_864,student864@gmail.com,31,77.5,Not Certified
+865,Student_865,student865@gmail.com,20,50.0,Not Certified
+866,Student_866,student866@gmail.com,23,57.49999999999999,Not Certified
+867,Student_867,student867@gmail.com,2,5.0,Not Certified
+868,Student_868,student868@gmail.com,30,75.0,Not Certified
+869,Student_869,student869@gmail.com,26,65.0,Not Certified
+870,Student_870,student870@gmail.com,20,50.0,Not Certified
+871,Student_871,student871@gmail.com,30,75.0,Not Certified
+872,Student_872,student872@gmail.com,23,57.49999999999999,Not Certified
+873,Student_873,student873@gmail.com,1,2.5,Not Certified
+874,Student_874,student874@gmail.com,11,27.500000000000004,Not Certified
+875,Student_875,student875@gmail.com,17,42.5,Not Certified
+876,Student_876,student876@gmail.com,34,85.0,Certified
+877,Student_877,student877@gmail.com,19,47.5,Not Certified
+878,Student_878,student878@gmail.com,36,90.0,Certified
+879,Student_879,student879@gmail.com,37,92.5,Certified
+880,Student_880,student880@gmail.com,3,7.5,Not Certified
+881,Student_881,student881@gmail.com,20,50.0,Not Certified
+882,Student_882,student882@gmail.com,10,25.0,Not Certified
+883,Student_883,student883@gmail.com,6,15.0,Not Certified
+884,Student_884,student884@gmail.com,30,75.0,Not Certified
+885,Student_885,student885@gmail.com,24,60.0,Not Certified
+886,Student_886,student886@gmail.com,5,12.5,Not Certified
+887,Student_887,student887@gmail.com,5,12.5,Not Certified
+888,Student_888,student888@gmail.com,20,50.0,Not Certified
+889,Student_889,student889@gmail.com,20,50.0,Not Certified
+890,Student_890,student890@gmail.com,35,87.5,Certified
+891,Student_891,student891@gmail.com,26,65.0,Not Certified
+892,Student_892,student892@gmail.com,1,2.5,Not Certified
+893,Student_893,student893@gmail.com,8,20.0,Not Certified
+894,Student_894,student894@gmail.com,35,87.5,Certified
+895,Student_895,student895@gmail.com,12,30.0,Not Certified
+896,Student_896,student896@gmail.com,31,77.5,Not Certified
+897,Student_897,student897@gmail.com,0,0.0,Not Certified
+898,Student_898,student898@gmail.com,30,75.0,Not Certified
+899,Student_899,student899@gmail.com,11,27.500000000000004,Not Certified
+900,Student_900,student900@gmail.com,27,67.5,Not Certified
+901,Student_901,student901@gmail.com,23,57.49999999999999,Not Certified
+902,Student_902,student902@gmail.com,8,20.0,Not Certified
+903,Student_903,student903@gmail.com,7,17.5,Not Certified
+904,Student_904,student904@gmail.com,26,65.0,Not Certified
+905,Student_905,student905@gmail.com,12,30.0,Not Certified
+906,Student_906,student906@gmail.com,12,30.0,Not Certified
+907,Student_907,student907@gmail.com,21,52.5,Not Certified
+908,Student_908,student908@gmail.com,16,40.0,Not Certified
+909,Student_909,student909@gmail.com,23,57.49999999999999,Not Certified
+910,Student_910,student910@gmail.com,12,30.0,Not Certified
+911,Student_911,student911@gmail.com,9,22.5,Not Certified
+912,Student_912,student912@gmail.com,4,10.0,Not Certified
+913,Student_913,student913@gmail.com,27,67.5,Not Certified
+914,Student_914,student914@gmail.com,2,5.0,Not Certified
+915,Student_915,student915@gmail.com,40,100.0,Certified
+916,Student_916,student916@gmail.com,22,55.00000000000001,Not Certified
+917,Student_917,student917@gmail.com,28,70.0,Not Certified
+918,Student_918,student918@gmail.com,13,32.5,Not Certified
+919,Student_919,student919@gmail.com,15,37.5,Not Certified
+920,Student_920,student920@gmail.com,1,2.5,Not Certified
+921,Student_921,student921@gmail.com,3,7.5,Not Certified
+922,Student_922,student922@gmail.com,35,87.5,Certified
+923,Student_923,student923@gmail.com,23,57.49999999999999,Not Certified
+924,Student_924,student924@gmail.com,16,40.0,Not Certified
+925,Student_925,student925@gmail.com,33,82.5,Certified
+926,Student_926,student926@gmail.com,37,92.5,Certified
+927,Student_927,student927@gmail.com,15,37.5,Not Certified
+928,Student_928,student928@gmail.com,5,12.5,Not Certified
+929,Student_929,student929@gmail.com,27,67.5,Not Certified
+930,Student_930,student930@gmail.com,23,57.49999999999999,Not Certified
+931,Student_931,student931@gmail.com,30,75.0,Not Certified
+932,Student_932,student932@gmail.com,26,65.0,Not Certified
+933,Student_933,student933@gmail.com,5,12.5,Not Certified
+934,Student_934,student934@gmail.com,12,30.0,Not Certified
+935,Student_935,student935@gmail.com,33,82.5,Certified
+936,Student_936,student936@gmail.com,31,77.5,Not Certified
+937,Student_937,student937@gmail.com,33,82.5,Certified
+938,Student_938,student938@gmail.com,0,0.0,Not Certified
+939,Student_939,student939@gmail.com,14,35.0,Not Certified
+940,Student_940,student940@gmail.com,32,80.0,Certified
+941,Student_941,student941@gmail.com,20,50.0,Not Certified
+942,Student_942,student942@gmail.com,23,57.49999999999999,Not Certified
+943,Student_943,student943@gmail.com,3,7.5,Not Certified
+944,Student_944,student944@gmail.com,23,57.49999999999999,Not Certified
+945,Student_945,student945@gmail.com,3,7.5,Not Certified
+946,Student_946,student946@gmail.com,13,32.5,Not Certified
+947,Student_947,student947@gmail.com,19,47.5,Not Certified
+948,Student_948,student948@gmail.com,3,7.5,Not Certified
+949,Student_949,student949@gmail.com,39,97.5,Certified
+950,Student_950,student950@gmail.com,4,10.0,Not Certified
+951,Student_951,student951@gmail.com,29,72.5,Not Certified
+952,Student_952,student952@gmail.com,10,25.0,Not Certified
+953,Student_953,student953@gmail.com,33,82.5,Certified
+954,Student_954,student954@gmail.com,15,37.5,Not Certified
+955,Student_955,student955@gmail.com,35,87.5,Certified
+956,Student_956,student956@gmail.com,18,45.0,Not Certified
+957,Student_957,student957@gmail.com,7,17.5,Not Certified
+958,Student_958,student958@gmail.com,20,50.0,Not Certified
+959,Student_959,student959@gmail.com,0,0.0,Not Certified
+960,Student_960,student960@gmail.com,7,17.5,Not Certified
+961,Student_961,student961@gmail.com,4,10.0,Not Certified
+962,Student_962,student962@gmail.com,3,7.5,Not Certified
+963,Student_963,student963@gmail.com,28,70.0,Not Certified
+964,Student_964,student964@gmail.com,23,57.49999999999999,Not Certified
+965,Student_965,student965@gmail.com,25,62.5,Not Certified
+966,Student_966,student966@gmail.com,30,75.0,Not Certified
+967,Student_967,student967@gmail.com,12,30.0,Not Certified
+968,Student_968,student968@gmail.com,0,0.0,Not Certified
+969,Student_969,student969@gmail.com,27,67.5,Not Certified
+970,Student_970,student970@gmail.com,40,100.0,Certified
+971,Student_971,student971@gmail.com,2,5.0,Not Certified
+972,Student_972,student972@gmail.com,35,87.5,Certified
+973,Student_973,student973@gmail.com,28,70.0,Not Certified
+974,Student_974,student974@gmail.com,0,0.0,Not Certified
+975,Student_975,student975@gmail.com,25,62.5,Not Certified
+976,Student_976,student976@gmail.com,31,77.5,Not Certified
+977,Student_977,student977@gmail.com,33,82.5,Certified
+978,Student_978,student978@gmail.com,0,0.0,Not Certified
+979,Student_979,student979@gmail.com,5,12.5,Not Certified
+980,Student_980,student980@gmail.com,8,20.0,Not Certified
